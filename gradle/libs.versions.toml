@@ -1,6 +1,6 @@
 [versions]
 sykepengerGradlePlugins = "20261213.1315"
-tbd-libs = "20261210.0930"
+tbd-libs = "20261213.0952"
 
 [libraries]
 jackson-module-kotlin = { module = "tools.jackson.module:jackson-module-kotlin" }
