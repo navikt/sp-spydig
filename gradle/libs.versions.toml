@@ -1,5 +1,5 @@
 [versions]
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.1315"
 tbd-libs = "20261210.0930"
 
 [libraries]
@@ -28,4 +28,4 @@ ktor-server = [
 ]
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }

@@ -2,6 +2,8 @@
 
 Sjekker at subsumsjonsmeldinger følger det felles JSON-skjemaet for subsumsjoner.
 
+Imaget heter `sp-spydig` som repoet, men Nais-applikasjonen heter av historiske grunner `spydig` og ikke `sp-spydig`.
+
 ## Hva appen gjør
 
 - Leser alle meldinger med `eventName` `subsumsjon` fra etterlevelsestrømmen og validerer dem mot [JSON-skjemaet for subsumsjoner](https://github.com/navikt/helse/blob/main/subsumsjon/json-schema-1.0.0.json).
